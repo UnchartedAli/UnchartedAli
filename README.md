@@ -50,8 +50,8 @@ I'm **Ali** — I build small, sharp tools in the dark: terminals, boot themes, 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=UnchartedAli&show_icons=true&theme=dark&bg_color=0d0d0d&title_color=ff7a1a&text_color=f3e9d2&icon_color=ff7a1a&border_color=3a2410" alt="GitHub stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=UnchartedAli&layout=compact&theme=dark&bg_color=0d0d0d&title_color=ff7a1a&text_color=f3e9d2&border_color=3a2410" alt="Top languages" height="165" />
+<!-- bonfire -->
+<!-- bonfire -->
 
 ### *YOU DIED … but the commit history lives on.*
 
